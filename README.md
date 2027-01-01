@@ -1,48 +1,55 @@
-<!-- thems: #gh-dark-mode-only, #gh-light-mode-only  -->
-
-<h1 align="center"> Hello World, Aktaruzzaman this side! 👋</h1>
-
-<h2 align="center">EAT | CODE | SLEEP < repeat </h2>
-
-- 💡 Flutter developer with around two year of experience building cross-platform mobile apps for Android and iOS.
-- 📱 Skilled in Flutter, REST API integration, and creating clean, responsive UI/UX designs.
-- 🚀 I enjoy turning ideas into smooth, user-friendly mobile experiences with modern tools and best practices.
-- 🧠 Currently learning more about backend development to strengthen my full-stack capabilities.
-- 🎯 Always exploring new technologies and aiming to grow as a developer through real-world projects and collaborations.
-- 🤝 Open to teamwork, contributions, and exciting app ideas—let’s build something great together!
-- ⚡ Fun fact: When I’m not coding, I love exploring new places and learning new skills.
+<h1 align="center">Hi, I'm Aktaruzzaman 👋</h1>
+<p align="center">
+  <b>Flutter developer building mobile apps for Android and iOS</b><br/>
+  Clean UI, solid state management, and apps that keep working offline.
+</p>
+<p align="center">
+  <a href="https://github.com/ebrahim626?tab=repositories"><img src="https://img.shields.io/badge/See%20my-Projects-02569B?style=for-the-badge\&logo=github" alt="Projects"/></a>
+  <img src="https://komarev.com/ghpvc/?username=ebrahim626\&style=for-the-badge\&color=0175C2\&label=PROFILE+VIEWS" alt="Profile views"/>
+</p>
 ---
-
-### 💻 Technologies I Use
-
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
+🚦 Right now
+📱 Around 2 years of Flutter development, on personal and freelance projects
+🔨 Building CareKit and Movies Core
+🧠 Growing my backend skills with ASP.NET Core and SignalR
+🎨 I also do UI/UX design
+🤝 Open to freelance work and collaboration
+---
+🛠️ Selected work
+Project	What it is	Stack
+CareKit	Free medicine reminder in English and Bangla. On Android, missed doses alert emergency contacts by Telegram or SMS. No server needed.	Flutter · Riverpod · Hive · Telegram Bot API
+NexTalk	Real-time chat app with an ASP.NET Core backend, local caching and paginated messages.	Flutter · SignalR · ASP.NET Core · SQL Server
+Movies Core (in progress)	Movie discovery app using the TMDB API.	Flutter · Riverpod · Dio · GoRouter
+Todo App	Tasks with calendar view, Google Sign-In and push notifications.	Flutter · Firebase · Riverpod
+---
+💻 Tech stack
+Mobile<br/>
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Riverpod](https://img.shields.io/badge/Riverpod-00B3A4?style=for-the-badge&logo=flutter&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white)
-![AndroidStudio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=android%20studio&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
+Backend and data<br/>
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
+![Hive](https://img.shields.io/badge/Hive%20CE-FFB300?style=for-the-badge)
+Tools<br/>
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VisualStudio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visual%20studio&logoColor=white)
-
 ---
-
-### 📊 GitHub Stats
-
-| <a href="https://justpaste.it/redirect/9yrw1/https%3A%2F%2Fgithub.com%2Febrahim626"><img align="center" src="https://github-readme-streak-stats.herokuapp.com?user=ebrahim626&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)" alt="Aktaruzzaman's github streak" /></a> | <a href="https://justpaste.it/redirect/9yrw1/https%3A%2F%2Fgithub.com%2Febrahim626"><img align="center" src="https://github-readme-stats.vercel.app/api?username=ebrahim626&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="Aktaruzzaman's github stats" /></a> |
-| :------------- | :-------------: |
-| <a href="https://justpaste.it/redirect/9yrw1/https%3A%2F%2Fgithub.com%2Febrahim626"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ebrahim626&layout=compact&theme=tokyonight&hide_border=true" /></a> |
-
-<br />
-<a href="https://justpaste.it/redirect/9yrw1/https%3A%2F%2Fgithub.com%2Febrahim626"><img align="center" src="https://github-readme-activity-graph.cyclic.app/graph?username=ebrahim626&bg_color=1a1b27&color=1f6feb&line=38bcad&point=628fdb&area=true&hide_border=true" alt="Aktaruzzaman's activity graph" /></a>
-
+📊 GitHub stats
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ebrahim626\&theme=tokyonight" alt="GitHub stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ebrahim626\&theme=tokyonight" alt="Top languages"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ebrahim626\&theme=tokyonight\&hide\_border=true" alt="GitHub streak"/>
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ebrahim626\&theme=tokyo-night\&hide\_border=true\&area=true" alt="Activity graph"/>
+</p>
 ---
-
-<details><summary>📈 Visitor Count</summary>
-
-> Counting of visitors to this page started on May 24, 2023.
-
-<div><img src="https://profile-counter.glitch.me/ebrahim626/count.svg" alt="visitor counter" /></div>
-
-</details>
-
+<p align="center"><i>EAT · CODE · SLEEP · repeat, and explore new places when I'm not coding.</i></p>
